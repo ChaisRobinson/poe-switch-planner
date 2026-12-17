@@ -6,7 +6,7 @@ Can a 16-port switch take one more access point? A free Ethernet jack answers on
 
 ## Try the office example
 
-Download the repository with **Code → Download ZIP**, extract it and open **index.html** in a modern browser. The planner needs no server or dependencies.
+[Open the live planner](https://chaisrobinson.github.io/poe-switch-planner/) or use **Code → Download ZIP**, extract the files and open **index.html** in a modern browser. The planner works offline and needs no dependencies.
 
 1. Select port **06**, pick **Access point**, enter a room name and choose **Update port**.
 2. The new device draws 22 W. The total rises from 103 W to 125 W, using 5 W of the planned reserve. The physical budget still has 25 W left.
